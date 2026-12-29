@@ -4,7 +4,7 @@ A daily-updated open dataset of **remote engineering roles** and **frontier AI-l
 
 ## Live Snapshot
 
-- **Dataset refreshed (UTC):** `2026-12-29T16:01:53Z`
+- **Dataset refreshed (UTC):** `2026-12-29T16:02:53Z`
 - **Total active direct-ATS roles on JobsDato:** 488,489 (12,259 posted in the last 24 hours across 18,908 hiring employers)
 - **Curated AI labs & top tech employers tracked here:** 52 companies (3,462 live open roles)
 - **Live remote roles across 10 engineering tracks:** 5,955
@@ -35,7 +35,7 @@ A daily-updated open dataset of **remote engineering roles** and **frontier AI-l
 
 ## Frontier AI Labs & Top Tech Employers Hiring Now
 
-Showing the top 35 tracked employers by live open roles. See [AI_LABS.md](AI_LABS.md) for all 52 companies and 1,303 sampled roles.
+Showing the top 35 tracked employers by live open roles. See [AI_LABS.md](AI_LABS.md) for all 52 companies and 1,302 sampled roles.
 
 | Company | Category | Live Open Roles | Sampled | With Posted Salary | Careers Hub |
 |---|---|---:|---:|---:|---|
@@ -63,7 +63,7 @@ Showing the top 35 tracked employers by live open roles. See [AI_LABS.md](AI_LAB
 | [Cohere](https://jobsdato.com/companies/cohere?utm_source=github&utm_medium=repo&utm_campaign=remote-ai-tech-jobs-2027) | AI Lab | 49 | 40 | 28 | [View jobs](https://jobsdato.com/companies/cohere?utm_source=github&utm_medium=repo&utm_campaign=remote-ai-tech-jobs-2027) |
 | [Crusoe](https://jobsdato.com/companies/crusoe?utm_source=github&utm_medium=repo&utm_campaign=remote-ai-tech-jobs-2027) | AI Hardware & Cloud | 45 | 40 | 37 | [View jobs](https://jobsdato.com/companies/crusoe?utm_source=github&utm_medium=repo&utm_campaign=remote-ai-tech-jobs-2027) |
 | [Mistral AI](https://jobsdato.com/companies/mistral-ai?utm_source=github&utm_medium=repo&utm_campaign=remote-ai-tech-jobs-2027) | AI Lab | 44 | 40 | 0 | [View jobs](https://jobsdato.com/companies/mistral-ai?utm_source=github&utm_medium=repo&utm_campaign=remote-ai-tech-jobs-2027) |
-| [Figma](https://jobsdato.com/companies/figma?utm_source=github&utm_medium=repo&utm_campaign=remote-ai-tech-jobs-2027) | Product & DevTools | 35 | 35 | 24 | [View jobs](https://jobsdato.com/companies/figma?utm_source=github&utm_medium=repo&utm_campaign=remote-ai-tech-jobs-2027) |
+| [Figma](https://jobsdato.com/companies/figma?utm_source=github&utm_medium=repo&utm_campaign=remote-ai-tech-jobs-2027) | Product & DevTools | 35 | 34 | 23 | [View jobs](https://jobsdato.com/companies/figma?utm_source=github&utm_medium=repo&utm_campaign=remote-ai-tech-jobs-2027) |
 | [Lambda](https://jobsdato.com/companies/lambda?utm_source=github&utm_medium=repo&utm_campaign=remote-ai-tech-jobs-2027) | AI Hardware & Cloud | 26 | 26 | 26 | [View jobs](https://jobsdato.com/companies/lambda?utm_source=github&utm_medium=repo&utm_campaign=remote-ai-tech-jobs-2027) |
 | [Ramp](https://jobsdato.com/companies/ramp?utm_source=github&utm_medium=repo&utm_campaign=remote-ai-tech-jobs-2027) | Fintech | 23 | 23 | 23 | [View jobs](https://jobsdato.com/companies/ramp?utm_source=github&utm_medium=repo&utm_campaign=remote-ai-tech-jobs-2027) |
 | [Plaid](https://jobsdato.com/companies/plaid?utm_source=github&utm_medium=repo&utm_campaign=remote-ai-tech-jobs-2027) | Fintech | 22 | 21 | 21 | [View jobs](https://jobsdato.com/companies/plaid?utm_source=github&utm_medium=repo&utm_campaign=remote-ai-tech-jobs-2027) |

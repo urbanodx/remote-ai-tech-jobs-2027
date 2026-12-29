@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-29T16:01:53Z",
+  "refreshed_at": "2026-12-29T16:02:53Z",
   "source": "https://jobsdato.com",
   "companies": [
     {
@@ -247,8 +247,8 @@
       "company": "Figma",
       "category": "Product & DevTools",
       "open_roles": 35,
-      "sampled_roles": 35,
-      "with_salary": 24,
+      "sampled_roles": 34,
+      "with_salary": 23,
       "url": "https://jobsdato.com/companies/figma?utm_source=github&utm_medium=repo&utm_campaign=remote-ai-tech-jobs-2027",
       "canonical_url": "https://jobsdato.com/companies/figma"
     },
@@ -523,7 +523,7 @@
       "canonical_url": "https://jobsdato.com/companies/anyscale"
     }
   ],
-  "count": 1303,
+  "count": 1302,
   "jobs": [
     {
       "id": "6b3364cf2c8b8a38bbd8a3bf",
@@ -19964,21 +19964,6 @@
       "posted_date": "2026-12-08",
       "posted_at": "2026-12-08T17:07:23+00:00",
       "canonical_url": "https://jobsdato.com/job/manager-creative-operations-at-figma-6b18412bf0d72656568d7d4d"
-    },
-    {
-      "id": "6b182a83f0d72656568d362c",
-      "company": "Figma",
-      "company_slug": "figma",
-      "company_category": "Product & DevTools",
-      "track": "",
-      "title": "Account Executive, Emerging Enterprise",
-      "location": "San Francisco, CA • New York, NY • United States",
-      "remote": false,
-      "direct_ats": true,
-      "salary": "125k USD a year",
-      "posted_date": "2026-12-08",
-      "posted_at": "2026-12-08T16:01:19+00:00",
-      "canonical_url": "https://jobsdato.com/job/account-executive-emerging-enterprise-at-figma-6b182a83f0d72656568d362c"
     },
     {
       "id": "6b2e9277fbd88daea34a02bb",

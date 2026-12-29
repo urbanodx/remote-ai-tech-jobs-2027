@@ -1,6 +1,6 @@
 # Fresh Remote Engineering and AI Roles
 
-Snapshot refreshed: `2026-12-29T16:01:53Z` | Deduplicated sample: **357** newest remote roles across 10 engineering tracks | Powered by [JobsDato](https://jobsdato.com/jobs/remote?utm_source=github&utm_medium=repo&utm_campaign=remote-ai-tech-jobs-2027).
+Snapshot refreshed: `2026-12-29T16:02:53Z` | Deduplicated sample: **357** newest remote roles across 10 engineering tracks | Powered by [JobsDato](https://jobsdato.com/jobs/remote?utm_source=github&utm_medium=repo&utm_campaign=remote-ai-tech-jobs-2027).
 
 ## Track Totals (Live on JobsDato)
 
