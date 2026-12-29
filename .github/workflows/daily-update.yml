@@ -1,0 +1,40 @@
+name: Daily Remote and AI Tech Jobs Update
+
+on:
+  schedule:
+    - cron: "30 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-remote-ai-tech-jobs-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Refresh remote and AI-lab jobs dataset
+        run: python3 scripts/update.py
+
+      - name: Commit and push if changed
+        run: |
+          if [ -n "$(git status --porcelain data/ README.md AI_LABS.md REMOTE_JOBS.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/ README.md AI_LABS.md REMOTE_JOBS.md
+            git commit -m "Update remote and AI-lab tech jobs dataset ($(date -u +%Y-%m-%d))"
+            git push
+          else
+            echo "No dataset changes detected."
+          fi

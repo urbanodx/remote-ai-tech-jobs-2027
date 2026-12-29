@@ -1,0 +1,53 @@
+company_slug,company,category,open_roles,sampled_roles,with_salary,canonical_url
+nvidia,NVIDIA,AI Hardware & Cloud,479,40,25,https://jobsdato.com/companies/nvidia
+stripe,Stripe,Fintech,407,40,0,https://jobsdato.com/companies/stripe
+anthropic,Anthropic,AI Lab,264,40,38,https://jobsdato.com/companies/anthropic
+uber,Uber,Consumer Tech,235,40,9,https://jobsdato.com/companies/uber
+databricks,Databricks,Data & AI,157,40,13,https://jobsdato.com/companies/databricks
+openai,OpenAI,AI Lab,148,40,21,https://jobsdato.com/companies/openai
+mongodb,MongoDB,Cloud & DevTools,138,40,8,https://jobsdato.com/companies/mongodb
+datadog,Datadog,Cloud & DevTools,120,40,25,https://jobsdato.com/companies/datadog
+gitlab,GitLab,Cloud & DevTools,114,40,18,https://jobsdato.com/companies/gitlab
+cloudflare,Cloudflare,Cloud & DevTools,105,40,11,https://jobsdato.com/companies/cloudflare
+airbnb,Airbnb,Consumer Tech,94,40,33,https://jobsdato.com/companies/airbnb
+snowflake,Snowflake,Data & AI,92,40,18,https://jobsdato.com/companies/snowflake
+coreweave,CoreWeave,AI Hardware & Cloud,85,40,37,https://jobsdato.com/companies/coreweave
+cognition,Cognition,AI Lab,83,40,0,https://jobsdato.com/companies/cognition
+glean,Glean,AI Application,81,40,32,https://jobsdato.com/companies/glean
+harvey,Harvey,AI Application,76,40,25,https://jobsdato.com/companies/harvey
+roblox,Roblox,Consumer Tech,67,40,35,https://jobsdato.com/companies/roblox
+brex,Brex,Fintech,65,40,36,https://jobsdato.com/companies/brex
+coinbase,Coinbase,Fintech,63,40,37,https://jobsdato.com/companies/coinbase
+deel,Deel,Remote-First Tech,55,40,35,https://jobsdato.com/companies/deel
+waymo,Waymo,Autonomous Systems,52,40,36,https://jobsdato.com/companies/waymo
+cohere,Cohere,AI Lab,49,40,28,https://jobsdato.com/companies/cohere
+crusoe,Crusoe,AI Hardware & Cloud,45,40,37,https://jobsdato.com/companies/crusoe
+mistral-ai,Mistral AI,AI Lab,44,40,0,https://jobsdato.com/companies/mistral-ai
+figma,Figma,Product & DevTools,35,35,24,https://jobsdato.com/companies/figma
+lambda,Lambda,AI Hardware & Cloud,26,26,26,https://jobsdato.com/companies/lambda
+ramp,Ramp,Fintech,23,23,23,https://jobsdato.com/companies/ramp
+plaid,Plaid,Fintech,22,21,21,https://jobsdato.com/companies/plaid
+perplexity,Perplexity,AI Lab,21,21,20,https://jobsdato.com/companies/perplexity
+notion,Notion,Product & DevTools,17,17,13,https://jobsdato.com/companies/notion
+scale-ai,Scale AI,AI Data & Eval,17,17,13,https://jobsdato.com/companies/scale-ai
+langchain,LangChain,AI Platform,15,15,14,https://jobsdato.com/companies/langchain
+sierra,Sierra,AI Application,15,15,7,https://jobsdato.com/companies/sierra
+baseten,Baseten,AI Infra,14,14,13,https://jobsdato.com/companies/baseten
+vercel,Vercel,Cloud & DevTools,14,14,11,https://jobsdato.com/companies/vercel
+cerebras,Cerebras Systems,AI Hardware & Cloud,13,13,9,https://jobsdato.com/companies/cerebras
+mercury,Mercury,Fintech,12,12,12,https://jobsdato.com/companies/mercury
+elevenlabs,ElevenLabs,AI Lab,11,11,0,https://jobsdato.com/companies/elevenlabs
+modal,Modal,AI Infra,11,11,11,https://jobsdato.com/companies/modal
+discord,Discord,Consumer Tech,10,10,10,https://jobsdato.com/companies/discord
+fireworks-ai,Fireworks AI,AI Infra,10,10,10,https://jobsdato.com/companies/fireworks-ai
+github,GitHub,Cloud & DevTools,10,10,9,https://jobsdato.com/companies/github
+palantir,Palantir,Enterprise AI,10,10,7,https://jobsdato.com/companies/palantir
+together-ai,Together AI,AI Infra,9,9,8,https://jobsdato.com/companies/together-ai
+supabase,Supabase,Cloud & DevTools,8,8,0,https://jobsdato.com/companies/supabase
+decagon,Decagon,AI Application,7,7,6,https://jobsdato.com/companies/decagon
+linear,Linear,Cloud & DevTools,4,4,1,https://jobsdato.com/companies/linear
+replit,Replit,Cloud & DevTools,3,3,3,https://jobsdato.com/companies/replit
+hugging-face,Hugging Face,AI Platform,2,2,0,https://jobsdato.com/companies/hugging-face
+pinecone,Pinecone,AI Infra,2,2,1,https://jobsdato.com/companies/pinecone
+posthog,PostHog,Cloud & DevTools,2,2,0,https://jobsdato.com/companies/posthog
+anyscale,Anyscale,AI Infra,1,1,1,https://jobsdato.com/companies/anyscale
