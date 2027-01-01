@@ -1,50 +1,49 @@
 company_slug,company,category,open_roles,sampled_roles,with_salary,canonical_url
-nvidia,NVIDIA,AI Hardware & Cloud,472,40,25,https://jobsdato.com/companies/nvidia
-stripe,Stripe,Fintech,393,40,0,https://jobsdato.com/companies/stripe
-anthropic,Anthropic,AI Lab,236,40,38,https://jobsdato.com/companies/anthropic
-uber,Uber,Consumer Tech,192,40,9,https://jobsdato.com/companies/uber
-databricks,Databricks,Data & AI,153,40,15,https://jobsdato.com/companies/databricks
-openai,OpenAI,AI Lab,131,40,21,https://jobsdato.com/companies/openai
-datadog,Datadog,Cloud & DevTools,113,40,26,https://jobsdato.com/companies/datadog
-cloudflare,Cloudflare,Cloud & DevTools,107,40,13,https://jobsdato.com/companies/cloudflare
-mongodb,MongoDB,Cloud & DevTools,103,40,8,https://jobsdato.com/companies/mongodb
-gitlab,GitLab,Cloud & DevTools,101,40,18,https://jobsdato.com/companies/gitlab
+nvidia,NVIDIA,AI Hardware & Cloud,436,40,30,https://jobsdato.com/companies/nvidia
+stripe,Stripe,Fintech,390,40,0,https://jobsdato.com/companies/stripe
+uber,Uber,Consumer Tech,180,40,9,https://jobsdato.com/companies/uber
+databricks,Databricks,Data & AI,149,40,17,https://jobsdato.com/companies/databricks
+anthropic,Anthropic,AI Lab,116,40,38,https://jobsdato.com/companies/anthropic
+openai,OpenAI,AI Lab,111,40,21,https://jobsdato.com/companies/openai
+mongodb,MongoDB,Cloud & DevTools,98,40,8,https://jobsdato.com/companies/mongodb
+datadog,Datadog,Cloud & DevTools,97,40,25,https://jobsdato.com/companies/datadog
+cloudflare,Cloudflare,Cloud & DevTools,95,40,13,https://jobsdato.com/companies/cloudflare
+gitlab,GitLab,Cloud & DevTools,94,40,18,https://jobsdato.com/companies/gitlab
 glean,Glean,AI Application,81,40,32,https://jobsdato.com/companies/glean
-cognition,Cognition,AI Lab,76,40,0,https://jobsdato.com/companies/cognition
-airbnb,Airbnb,Consumer Tech,75,40,33,https://jobsdato.com/companies/airbnb
-harvey,Harvey,AI Application,74,40,29,https://jobsdato.com/companies/harvey
-roblox,Roblox,Consumer Tech,67,40,35,https://jobsdato.com/companies/roblox
-coreweave,CoreWeave,AI Hardware & Cloud,66,40,38,https://jobsdato.com/companies/coreweave
-snowflake,Snowflake,Data & AI,62,40,19,https://jobsdato.com/companies/snowflake
-coinbase,Coinbase,Fintech,58,40,37,https://jobsdato.com/companies/coinbase
-deel,Deel,Remote-First Tech,57,40,32,https://jobsdato.com/companies/deel
-brex,Brex,Fintech,55,40,36,https://jobsdato.com/companies/brex
-cohere,Cohere,AI Lab,44,40,28,https://jobsdato.com/companies/cohere
+cognition,Cognition,AI Lab,75,40,0,https://jobsdato.com/companies/cognition
+airbnb,Airbnb,Consumer Tech,72,40,32,https://jobsdato.com/companies/airbnb
+harvey,Harvey,AI Application,72,40,28,https://jobsdato.com/companies/harvey
+coreweave,CoreWeave,AI Hardware & Cloud,65,40,37,https://jobsdato.com/companies/coreweave
+roblox,Roblox,Consumer Tech,64,40,35,https://jobsdato.com/companies/roblox
+snowflake,Snowflake,Data & AI,56,40,19,https://jobsdato.com/companies/snowflake
+coinbase,Coinbase,Fintech,55,40,37,https://jobsdato.com/companies/coinbase
+deel,Deel,Remote-First Tech,53,40,32,https://jobsdato.com/companies/deel
+brex,Brex,Fintech,44,40,36,https://jobsdato.com/companies/brex
 mistral-ai,Mistral AI,AI Lab,44,40,0,https://jobsdato.com/companies/mistral-ai
+cohere,Cohere,AI Lab,42,40,28,https://jobsdato.com/companies/cohere
 crusoe,Crusoe,AI Hardware & Cloud,40,40,37,https://jobsdato.com/companies/crusoe
-waymo,Waymo,Autonomous Systems,39,39,35,https://jobsdato.com/companies/waymo
-figma,Figma,Product & DevTools,23,23,12,https://jobsdato.com/companies/figma
-perplexity,Perplexity,AI Lab,20,20,20,https://jobsdato.com/companies/perplexity
-ramp,Ramp,Fintech,19,19,19,https://jobsdato.com/companies/ramp
-lambda,Lambda,AI Hardware & Cloud,18,18,18,https://jobsdato.com/companies/lambda
-plaid,Plaid,Fintech,18,18,18,https://jobsdato.com/companies/plaid
+waymo,Waymo,Autonomous Systems,32,32,29,https://jobsdato.com/companies/waymo
+perplexity,Perplexity,AI Lab,22,22,22,https://jobsdato.com/companies/perplexity
+figma,Figma,Product & DevTools,21,21,10,https://jobsdato.com/companies/figma
+ramp,Ramp,Fintech,18,18,18,https://jobsdato.com/companies/ramp
+lambda,Lambda,AI Hardware & Cloud,16,16,16,https://jobsdato.com/companies/lambda
+plaid,Plaid,Fintech,15,15,15,https://jobsdato.com/companies/plaid
 scale-ai,Scale AI,AI Data & Eval,15,15,10,https://jobsdato.com/companies/scale-ai
 baseten,Baseten,AI Infra,14,14,13,https://jobsdato.com/companies/baseten
-cerebras,Cerebras Systems,AI Hardware & Cloud,13,13,9,https://jobsdato.com/companies/cerebras
-notion,Notion,Product & DevTools,13,13,10,https://jobsdato.com/companies/notion
 sierra,Sierra,AI Application,13,13,7,https://jobsdato.com/companies/sierra
-vercel,Vercel,Cloud & DevTools,13,13,9,https://jobsdato.com/companies/vercel
-langchain,LangChain,AI Platform,12,12,11,https://jobsdato.com/companies/langchain
-elevenlabs,ElevenLabs,AI Lab,11,11,0,https://jobsdato.com/companies/elevenlabs
+notion,Notion,Product & DevTools,12,12,9,https://jobsdato.com/companies/notion
+vercel,Vercel,Cloud & DevTools,12,12,8,https://jobsdato.com/companies/vercel
+cerebras,Cerebras Systems,AI Hardware & Cloud,11,11,7,https://jobsdato.com/companies/cerebras
 fireworks-ai,Fireworks AI,AI Infra,11,11,10,https://jobsdato.com/companies/fireworks-ai
 modal,Modal,AI Infra,11,11,11,https://jobsdato.com/companies/modal
-mercury,Mercury,Fintech,10,10,10,https://jobsdato.com/companies/mercury
-github,GitHub,Cloud & DevTools,8,8,7,https://jobsdato.com/companies/github
+langchain,LangChain,AI Platform,10,10,9,https://jobsdato.com/companies/langchain
+elevenlabs,ElevenLabs,AI Lab,9,9,0,https://jobsdato.com/companies/elevenlabs
+mercury,Mercury,Fintech,9,9,9,https://jobsdato.com/companies/mercury
 together-ai,Together AI,AI Infra,8,8,8,https://jobsdato.com/companies/together-ai
 palantir,Palantir,Enterprise AI,7,7,4,https://jobsdato.com/companies/palantir
-discord,Discord,Consumer Tech,6,6,6,https://jobsdato.com/companies/discord
 supabase,Supabase,Cloud & DevTools,6,6,0,https://jobsdato.com/companies/supabase
 decagon,Decagon,AI Application,5,5,5,https://jobsdato.com/companies/decagon
+discord,Discord,Consumer Tech,5,5,5,https://jobsdato.com/companies/discord
 linear,Linear,Cloud & DevTools,3,3,0,https://jobsdato.com/companies/linear
 posthog,PostHog,Cloud & DevTools,3,3,0,https://jobsdato.com/companies/posthog
 hugging-face,Hugging Face,AI Platform,2,2,0,https://jobsdato.com/companies/hugging-face
